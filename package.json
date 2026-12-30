@@ -1,6 +1,6 @@
 {
   "name": "pi-speed",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Pi extension that toggles fast mode for Claude and OpenAI models, per session, provider, or model.",
   "type": "module",
   "license": "MIT",

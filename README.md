@@ -37,4 +37,4 @@ npm test
 
 The tests run real Pi against a local stub, so they cost nothing.
 
-To release, raise `version` in `package.json` and merge to `main`. GitHub Actions stages the package on npm, and it goes public once approved there with 2FA. Staging needs an `NPM_TOKEN` secret in the repository's `npm` environment.
+To release, raise `version` in `package.json` and merge to `main`. GitHub Actions stages the package on npm, and it goes public once approved there with 2FA. In npm's trusted publisher settings, select GitHub Actions for `ac8318740/pi-speed`, workflow `publish-npm.yml`, and environment `npm`. Leave direct publishing and dist-tag management disabled.
